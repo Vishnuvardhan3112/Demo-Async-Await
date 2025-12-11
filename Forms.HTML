@@ -1,0 +1,78 @@
+<!-- <html>
+    <head><title>Form Validation</title>
+    <script type="text/javascript">
+    </script>
+    </head>
+    <body>
+        <form>
+            <input name="Email" placeholder="Email" type="text"><br>
+            <input name="password" placeholder="password" type="text"><br>
+            <button type="submit">submit</button>
+        </form>
+    </body>
+</html> -->
+
+<!-- <html>
+    <head><title>Form Validation</title></head>
+    <body>
+        <script type="text/java"></script>
+        <form>
+            <input name="Email" placeholder="Email" type="text"><br>
+            <input name="password" placeholder="password" type="text"><br>
+            <button type="submit">submit</button>
+        </form>
+    </body>
+</html> -->
+
+<!-- <html>
+    <head><title>Form Validation</title>
+    <script type="text/javascript">
+        function Validate(){
+            if(document.myForm.Email.value==""){
+            alert("Please provide your Email ID");
+            document.myForm.Email.focus();
+        }else if(document.myForm.password.value==""){
+            alert("Please enter your password");
+            document.myForm.password.focus();
+        }
+        else{}
+    }
+    </script>
+    </head>
+    <body>
+        <form action="message.HTML" name="myForm" onsubmit="Validate()">
+            <input name="Email" placeholder="Email" type="text"><br>
+            <input name="password" placeholder="password" type="text"><br>
+            <button type="submit">submit</button>
+        </form>
+    </body>
+</html> -->
+
+
+<html>
+    <head><title>Form Validation</title>
+    <script type="text/javascript">
+        function Validate(){
+            if(document.myForm.Email.value==""){
+            alert("Please provide your Email ID");
+            document.myForm.Email.focus();
+            return false
+        }else if(document.myForm.password.value==""){
+            alert("Please enter your password");
+            document.myForm.password.focus();
+            return false
+        }
+        else{
+            return true
+        }
+    }
+    </script>
+    </head>
+    <body>
+        <form action="message.HTML" name="myForm" onsubmit="return(Validate());">
+            <input name="Email" placeholder="Email" type="text"><br>
+            <input name="password" placeholder="password" type="text"><br>
+            <button type="submit">submit</button>
+        </form>
+    </body>
+</html>
